@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\Gestion_de_esutidiantes\Gestion_de_esutidiantes\bin\Debug\net8.0\Gestion_de_esutidiantes.exe
+C:\Users\User\source\repos\Gestion_de_esutidiantes\Gestion_de_esutidiantes\bin\Debug\net8.0\Gestion_de_esutidiantes.deps.json
+C:\Users\User\source\repos\Gestion_de_esutidiantes\Gestion_de_esutidiantes\bin\Debug\net8.0\Gestion_de_esutidiantes.runtimeconfig.json
+C:\Users\User\source\repos\Gestion_de_esutidiantes\Gestion_de_esutidiantes\bin\Debug\net8.0\Gestion_de_esutidiantes.dll
+C:\Users\User\source\repos\Gestion_de_esutidiantes\Gestion_de_esutidiantes\bin\Debug\net8.0\Gestion_de_esutidiantes.pdb
+C:\Users\User\source\repos\Gestion_de_esutidiantes\Gestion_de_esutidiantes\obj\Debug\net8.0\Gestion_de_esutidiantes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\Gestion_de_esutidiantes\Gestion_de_esutidiantes\obj\Debug\net8.0\Gestion_de_esutidiantes.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\Gestion_de_esutidiantes\Gestion_de_esutidiantes\obj\Debug\net8.0\Gestion_de_esutidiantes.AssemblyInfo.cs
+C:\Users\User\source\repos\Gestion_de_esutidiantes\Gestion_de_esutidiantes\obj\Debug\net8.0\Gestion_de_esutidiantes.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\Gestion_de_esutidiantes\Gestion_de_esutidiantes\obj\Debug\net8.0\Gestion_de_esutidiantes.dll
+C:\Users\User\source\repos\Gestion_de_esutidiantes\Gestion_de_esutidiantes\obj\Debug\net8.0\refint\Gestion_de_esutidiantes.dll
+C:\Users\User\source\repos\Gestion_de_esutidiantes\Gestion_de_esutidiantes\obj\Debug\net8.0\Gestion_de_esutidiantes.pdb
+C:\Users\User\source\repos\Gestion_de_esutidiantes\Gestion_de_esutidiantes\obj\Debug\net8.0\Gestion_de_esutidiantes.genruntimeconfig.cache
+C:\Users\User\source\repos\Gestion_de_esutidiantes\Gestion_de_esutidiantes\obj\Debug\net8.0\ref\Gestion_de_esutidiantes.dll
